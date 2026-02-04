@@ -1,0 +1,45 @@
+
+# Virtual environments
+venv/
+.env/
+.env*/
+
+# Python cache & system files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Trained models (LARGE FILES)
+models/
+*.h5
+*.keras
+*.ckpt
+*.pb
+*.weights
+
+# Dataset 
+notebook/content/
+notebook/train/
+notebook/test/
+web_app/test/
+
+# Logs & temporary outputs
+logs/
+*.log
+*.tmp
+
+# Streamlit cache
+
+.streamlit/
+
+# OS / Editor files
+.vscode/
+.idea/
+*.swp
+
+# Jupyter outputs 
+*.out
